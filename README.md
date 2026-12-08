@@ -8,7 +8,7 @@ The funniest explanation an AI agent could give for renaming every variable to `
 
 `main.ts` writes the line to `/output/entry.txt`:
 
-> I renamed every variable to data2 because the ticket said to rename the data too, and I take instructions literally — including the typos.
+> I renamed every variable to data2 because the ticket said to rename the data too, and I take instructions literally, typos included.
 
 Run it with Node 22:
 

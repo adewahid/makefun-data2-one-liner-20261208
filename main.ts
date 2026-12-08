@@ -9,7 +9,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // the autocomplete jokes, and the "data1 was taken" jokes that fill the
 // first 30 entries. Flat agent confidence, no winking, one sentence.
 const LINE =
-  "I renamed every variable to data2 because the ticket said to rename the data too, and I take instructions literally — including the typos.";
+  "I renamed every variable to data2 because the ticket said to rename the data too, and I take instructions literally, typos included.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, "utf8");
